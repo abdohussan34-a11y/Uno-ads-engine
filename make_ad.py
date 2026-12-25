@@ -1,7 +1,7 @@
 # محرك اعلانات UNO
 import os
-IMAGE = "Assets/uno.jpg"
-TEXT = "أونو برتقال - مذاق منعش وطاقة أكبر"
+IMAGE = "Assets/uno.png"
+TEXT = "أونو مانجو - طعم الذ وانعاش أكبر"
 OUTPUT = "Export/uno_ad_1.mp4"
 print("جاري انشاء الصوت...")
 os.system(f'edge-tts --voice ar-SA-HamedNeural --file Assets/voice.mp3 --text "{TEXT}"')
